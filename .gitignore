@@ -1,0 +1,12 @@
+# Node
+node_modules/
+dist/
+release/
+npm-debug.log
+yarn-error.log
+
+# Mac
+.DS_Store
+
+# Windows
+Thumbs.db
